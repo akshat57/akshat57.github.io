@@ -83,6 +83,7 @@ a:hover { color: var(--accent-ink); text-decoration-thickness: 2px; }
 .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(36px, 5vw, 62px); line-height: 1.03; letter-spacing: -0.022em; color: var(--ink); margin: 0; text-wrap: balance; }
 .title-kicker { display: block; margin-bottom: 12px; font-size: clamp(20px, 2.1vw, 27px); font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; color: var(--accent-ink); }
 .title-main { display: block; }
+.pubdate { margin: 16px 0 0; font-size: 15.5px; font-weight: 500; line-height: 1.5; color: var(--muted); }
 .byline { display: grid; grid-template-columns: max-content max-content; gap: 3px 30px; font-size: 15.5px; line-height: 1.5; }
 .byline-label { font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin-bottom: 6px; }
 .author-name { justify-self: start; font-weight: 600; color: var(--ink); text-decoration: none; }
@@ -94,7 +95,7 @@ a:hover { color: var(--accent-ink); text-decoration-thickness: 2px; }
 .lede { font-size: 22px; line-height: 1.42; color: var(--muted); margin: 0; max-width: 27em; text-wrap: balance; }
 @media (min-width: 1000px) {
   .hero-head { grid-template-columns: minmax(0, 1fr) max-content; grid-template-areas: "title title" "lede meta"; column-gap: 72px; row-gap: 32px; align-items: start; }
-  .hero h1 { grid-area: title; }
+  .hero-title { grid-area: title; }
   .lede { grid-area: lede; padding-top: 2px; }
   .hero-meta { grid-area: meta; }
 }
